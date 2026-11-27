@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/snowman.js": {
+      "includeFiles": "assets/snowman/**"
+    }
+  }
+}
